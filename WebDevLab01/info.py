@@ -2,7 +2,7 @@
 #This File will contain the information to be displayed in your portfolio
 
 #CHANGE BELOW
-profile_picture = "Images/profile.png"
+profile_picture = "WebDevLab01/Images/profile.png"
 about_me = "Howdy! My name is Karina Marquez and I am a proud Texan. I love music, especially Taylor Swift (my favorite album is folklore), and I have three cats back home that I adore. I enjoy watching movies and shows, reading, and self-care nights. During my time studying at GT in Atlanta, I hope to foster connections with my peers and educators, gain experience valuable to my passions and career goals, and attend many concerts!"
 
 
