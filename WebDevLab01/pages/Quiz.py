@@ -125,62 +125,62 @@ def buttonPress():
             album = "Taylor Swift"
             description = "Taylor Swift's first album released in 2006! Her country roots shine bright in her self-titled debut album, and its Taylor's Version is yet to be released!"
             favTracks = ["- Cold As You", "- The Outside", "- Mary's Song (Oh My My My)"]
-            albumPicture = "Images/TSdebut.png"
+            albumPicture = "WebDevLab01/Images/TSdebut.png"
         elif albumNum == 2:
             album = "Fearless (Taylor's Version)"
             description = "Taylor Swift's first re-recorded album with songs from The Vault released in 2021!"
             favTracks = ["- The Way I Loved You", "- The Other Side Of The Door", "- Mr. Perfectly Fine"]
-            albumPicture = "Images/TSfearless.png"
+            albumPicture = "WebDevLab01/Images/TSfearless.png"
         elif albumNum == 3:
             album = "Speak Now (Taylor's Version)"
             description = "Taylor Swift's third re-recorded album released in the middle of The Eras Tour in 2023."
             favTracks = ["- Back To December", "- Innocent", "- Haunted"]
-            albumPicture = "Images/TSspeaknow.png"
+            albumPicture = "WebDevLab01/Images/TSspeaknow.png"
         elif albumNum == 4:
             album = "Red (Taylor's Version)"
             description = "Taylor Swift's second re-recorded album released in 2021!"
             favTracks = ["- State Of Grace", "- Begin Again", "- All Too Well (10 Minute Version)"]
-            albumPicture = "Images/TSred.png"
+            albumPicture = "WebDevLab01/Images/TSred.png"
         elif albumNum == 5:
             album = "1989 (Taylor's Version)"
             description = "Taylor Swift's fourth re-recorded album released in 2023!"
             favTracks = ["- Out Of The Woods", "- Clean", "- Is It Over Now?"]
-            albumPicture = "Images/TS1989.png"
+            albumPicture = "WebDevLab01/Images/TS1989.png"
         elif albumNum == 6:
             album = "reputation"
             description = "Taylor Swift's history-making album in response to ongoing social media hate in 2017. Before this album, she took a break from music for three years."
             favTracks = ["- Don't Blame Me", "- Getaway Car", "- Call It What You Want"]
-            albumPicture = "Images/TSrep.jpg"
+            albumPicture = "WebDevLab01/Images/TSrep.jpg"
         elif albumNum == 7:
             album = "Lover"
             description = "Taylor Swift's ... album released in 2019."
             favTracks = ["- Cruel Summer", "- Death By A Thousand Cuts", "- Afterglow"]
-            albumPicture = "Images/TSlover.jpg"
+            albumPicture = "WebDevLab01/Images/TSlover.jpg"
         elif albumNum == 8:
             album = "folklore"
             description = "Taylor Swift's ... released in 2020."
             favTracks = ["- seven", "- this is me trying", "- betty"]
-            albumPicture = "Images/TSfolklore.jpg"
+            albumPicture = "WebDevLab01/Images/TSfolklore.jpg"
         elif albumNum == 9:
             album = "evermore"
             description = "Taylor Swift's sister album to 'folklore' released in 2021."
             favTracks = ["- champagne problems", "- ivy", "- cowboy like me"]
-            albumPicture = "Images/TSevermore.png"
+            albumPicture = "WebDevLab01/Images/TSevermore.png"
         elif albumNum == 10:
             album = "Midnights"
             description = "Taylor Swift's tenth studio album released in 2022. This album features Lana Del Rey and kickstarted the friendship bracelet trend."
             favTracks = ["- Maroon", "- Mastermind", "- The Great War"]
-            albumPicture = "Images/TSmidnights.png"
+            albumPicture = "WebDevLab01/Images/TSmidnights.png"
         elif albumNum == 11:
             album = "The Tortured Poets Department"
             description = "Taylor Swift's first double album including The Anthology released in 2024. This is her longest album to date with 31 tracks!"
             favTracks = ["- My Boy Only Breaks His Favorite Toys", "- Guilty as Sin?", "- So High School"]
-            albumPicture = "Images/TSttpd.png"
+            albumPicture = "WebDevLab01/Images/TSttpd.png"
         elif albumNum == 12:
             album = "The Life of a Showgirl"
             description = "Taylor Swift's latest album released in 2025! This album features Sabrina Carpenter, released after the conclusion of The Eras Tour"
             favTracks = ["- Opalite", "- Father Figure", "- Ruin The Friendship"]
-            albumPicture = "Images/TStloas.jpg"
+            albumPicture = "WebDevLab01/Images/TStloas.jpg"
 
 
         st.header(f"Your Taylor Swift album is... {album}!")
@@ -196,3 +196,4 @@ def buttonPress():
                 st.write(track)
         
 buttonPress()
+
